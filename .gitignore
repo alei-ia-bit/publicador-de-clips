@@ -1,0 +1,21 @@
+# Claves y tokens: dan acceso a tus cuentas, nunca se suben
+config.json
+client_secret.json
+token_*.json
+token_temporal.txt
+
+# Datos de cada usuario
+calendario.csv
+calendario_anterior.csv
+estado.json
+agenda.csv
+registro.log
+*.lock
+bandeja/
+publicados/
+entrada/
+clips/
+pendientes/
+
+__pycache__/
+*.tmp

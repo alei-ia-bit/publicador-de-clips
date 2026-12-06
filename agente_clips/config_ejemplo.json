@@ -1,0 +1,53 @@
+{
+  "carpeta_entrada": "entrada",
+  "carpeta_clips": "clips",
+  "carpeta_pendientes": "pendientes",
+  "bandeja_publicador": "../publicador/bandeja",
+  "copiar_a_bandeja": true,
+  "formato_carpeta": "{num}_{titulo}",
+  "mover_originales": true,
+
+  "nicho": "Clips cortos de GTA 6 (GTA VI) y gaming: momentos graciosos, caídas, choques, persecuciones, caos y reacciones en directo de streamers",
+  "publico": "Jóvenes de 16 a 35 años de España y Latinoamérica que siguen GTA y gaming",
+  "idioma": "español (neutro, que se entienda en España y Latinoamérica)",
+  "max_caracteres_titulo": 90,
+  "min_hashtags": 30,
+  "fotogramas_ia": 8,
+
+  "titulos_ejemplo": [
+    "¡DESPEGA EN EL AVIÓN Y SE DA CUENTA DE QUE NO TIENE RUEDAS! ✈️😱",
+    "ENCIENDE LA TELE EN CASA Y LA REACCIÓN LO DICE TODO 📺😂",
+    "¡CAÍDA EN BICICLETA Y REACCIÓN A TOPE EN LA CALLE! 🚴‍♂️😂",
+    "¡EL CAMIÓN CONVIERTE EL CHOQUE EN UN CAOS TOTAL! 🚚💥",
+    "BAJA EN MOTO POR LA LADERA Y ACABA ENTRE CAMIONES 🏍️🚛",
+    "DISPARO NOCTURNO, MOTO AL POSTE Y COCHE EN LLAMAS 🔥😱"
+  ],
+
+  "hashtags_fijos": [
+    "#GTA6", "#GTAVI", "#GTA6Gameplay", "#GTA6Funny", "#GTA6Moments", "#RockstarGames", "#GTA",
+    "#ViceCity", "#Gaming", "#Videojuegos", "#Shorts", "#YouTube", "#GTACommunity", "#Gameplay",
+    "#MomentosGaming", "#tiktok", "#threads", "#reels", "#GTA6Clips", "#HumorGaming",
+    "#viral", "#viralvideo", "#viralshorts", "#viralreels"
+  ],
+  "hashtags_relleno": [
+    "#GTA6Online", "#GamingClips", "#ClipsDivertidos", "#GamerEspañol", "#Humor", "#ParaTi",
+    "#FYP", "#Trending", "#OpenWorld", "#GTAClips"
+  ],
+  "reglas_extra": "",
+
+  "miniatura": {
+    "fuente": "impact.ttf",
+    "color_arriba": "#FFE600",
+    "color_abajo": "#FF7A00",
+    "color_contorno": "#2A0700",
+    "inclinacion": -3,
+    "posicion": "abajo",
+    "logo": ""
+  },
+
+  "ia": {
+    "api_key": "",
+    "modelo": "claude-opus-5-5",
+    "esfuerzo": "medium"
+  }
+}

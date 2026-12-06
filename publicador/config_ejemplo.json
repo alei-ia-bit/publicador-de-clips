@@ -1,0 +1,10 @@
+{
+  "zona_horaria": "Europe/Madrid",
+  "tolerancia_minutos": 180,
+  "youtube": {
+    "categoria": "20",
+    "privacidad": "public",
+    "para_ninos": false,
+    "subir_por_adelantado": false
+  }
+}
